@@ -1,0 +1,7 @@
+{
+  "name": "Nebula Drive OS",
+  "description": "A futuristic, smart electric vehicle dashboard featuring real-time controls, navigation, media playback, and an AI-powered assistant.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
